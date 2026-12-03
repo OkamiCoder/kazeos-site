@@ -8,7 +8,7 @@ application — it is not part of the operating system source code.
 - **Author:** [OkamiCoder](https://github.com/OkamiCoder)
 
 ## Live Site
-  
+   
 After the first deploy, the site is available at:
    
 ```
