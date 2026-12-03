@@ -13,7 +13,7 @@ After the first deploy, the site is available at:
    
 ```
 https://okamicoder.github.io/kazeos-site/
-```
+``` 
 
 If the repository name or the deployment target changes, update `base`
 in `vite.config.js` and `og:url` in `index.html` accordingly.
