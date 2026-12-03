@@ -10,7 +10,7 @@ application — it is not part of the operating system source code.
 ## Live Site
  
 After the first deploy, the site is available at:
-
+ 
 ```
 https://okamicoder.github.io/kazeos-site/
 ```
