@@ -3,7 +3,7 @@
 Official landing page for **KazeOS**, a minimalist Linux distribution
 built on top of Arch Linux. The site is a standalone Vue 3 single-page
 application — it is not part of the operating system source code.
-
+ 
 - **Distribution repository:** https://github.com/OkamiCoder/KazeOS
 - **Author:** [OkamiCoder](https://github.com/OkamiCoder)
 
